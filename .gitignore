@@ -1,0 +1,16 @@
+# 论文（不上传）
+研究论文/
+paper/
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 项目根目录下的原始文件（不上传）
+智能车光照适应算法初步研究.docx
+智能车项目.png
+
+# 系统文件
+Thumbs.db
+.DS_Store

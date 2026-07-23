@@ -1,0 +1,4 @@
+# 光照自适应算法 — 运行环境依赖
+opencv-python>=4.5.0
+numpy>=1.20.0
+matplotlib>=3.0.0
